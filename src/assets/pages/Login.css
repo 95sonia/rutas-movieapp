@@ -1,0 +1,38 @@
+.formLogin,
+.formRegistro,
+.formularioCrear,
+.formEditar,
+.formMovie,
+.buscadorPelis {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+}
+
+.formLogin label,
+.formRegistro label,
+.formularioCrear label,
+.formEditar label,
+.formMovie label,
+.buscadorPelis label {
+    font-weight: 600;
+}
+
+.formLogin input,
+.formRegistro input,
+.formularioCrear input,
+.formEditar input,
+.formMovie input,
+.formularioCrear textarea,
+.formEditar textarea,
+.formMovie textarea,
+.buscadorPelis input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
